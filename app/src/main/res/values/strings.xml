@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">输入助手</string>
+    <string name="accessibility_label">输入助手</string>
+    <string name="accessibility_description">开启后，输入助手可以把悬浮窗中输入的文字写入其他应用的输入框。</string>
+</resources>
